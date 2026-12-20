@@ -1,11 +1,16 @@
-<!-- Header Wave Animation -->
+<!-- Big Animated Name Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Muneer%20Adel&fontSize=55&fontAlignY=38&animation=twinkling&desc=.NET%20%26%20C%23%20Developer&descAlignY=62&descSize=22" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=48&duration=2200&pause=4000&color=A855F7&center=true&vCenter=true&width=760&height=85&lines=Moner+Adel" alt="Moner Adel" />
 </p>
 
-<!-- Typing Animation -->
+<!-- Animated Subtitle & Typing Effect -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+Practical+Desktop+%26+Web+Apps;Focused+on+C%23%2C+ASP.NET+Core+%26+SQL+Server;Always+Learning+%26+Improving+Code+Quality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=45&lines=.NET+%26+C%23+Developer;Desktop+%2C+Web+%26+SQL+Server;ASP.NET+Core+%26+EF+Core+Builder;Turning+Real+Needs+Into+Code" alt="Animated Role" />
+</p>
+
+<!-- Subtle Animated Status Pill -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2200&pause=1200&color=22D3EE&center=true&vCenter=true&width=520&height=30&lines=Inventory+%26+POS+Systems;Clean+CRUD+%26+Architecture;Always+Shipping+%26+Learning" alt="Animated Focus" />
 </p>
 
 <!-- Social Badges -->
@@ -27,9 +32,9 @@
 <p>Computer &amp; IT student and <strong>.NET / C# developer</strong> building practical desktop, web, and database-driven applications. I focus on turning real operational needs into clean, reliable software.</p>
 
 ```csharp
-var muneer = new Developer
+var moner = new Developer
 {
-    Name = "Muneer Adel",
+    Name = "Moner Adel",
     Focus = new[] { "C#", "ASP.NET Core", "Windows Forms", "SQL Server" },
     CurrentlyBuilding = "Inventory, POS & CRUD Management Systems",
     Goal = "Writing clean, maintainable code and growing every day"
