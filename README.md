@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Muneer Adel Banner" width="100%" />
+  <img src="./banner.png" alt="Moner Adel " width="200%" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 ## About Me
 
 ```csharp
-var muneer = new Developer
+var moner = new Developer
 {
     Name = "Moner Adel",
     Role = "Software Engineer | Full Stack .NET Developer",
