@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.png" alt="Muneer Adel Banner" width="100%" />
+</p>
 
-<!--
-**Moner069adel/Moner069adel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://example.com"><img src="https://img.shields.io/badge/WEBSITE-7B2CBF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:muneer@example.com"><img src="https://img.shields.io/badge/EMAIL-D93829?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```csharp
+var muneer = new Developer
+{
+    Name = "Moner Adel",
+    Role = "Software Engineer | Full Stack .NET Developer",
+    Focus = new[] { ".NET", "Clean Architecture", "APIs" }
+};
